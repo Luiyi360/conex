@@ -42,7 +42,10 @@ _flutter.buildConfig = {"engineRevision":"95122026668d749d712dbdb069255e7385e502
 
 _flutter.loader.load({
   onEntrypointLoaded: async (engine) => {
-    const app = await engine.initializeEngine();
+    const app = await engine.initializeEngine({
+      // Los emojis de colores, desde aquí y no desde Google (tool/web/construir.py).
+      fontFallbackBaseUrl: 'assets/emojis/',
+    });
     await app.runApp();
     window.conexLista();
   },
