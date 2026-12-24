@@ -1,0 +1,18 @@
+{
+  "id": "/conex/web/",
+  "name": "Conex",
+  "short_name": "Conex",
+  "description": "Cobertura, WiFi y conexión en Cuba",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#EAF8FF",
+  "theme_color": "#54C5F8",
+  "icons": [
+    {"src": "icons/icono-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icono-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

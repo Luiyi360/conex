@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es" translate="no">
+<head>
+  <base href="/conex/web/">
+  <meta charset="UTF-8">
+  <title>Conex</title>
+  <meta name="description" content="Conex en el navegador: cobertura, WiFi y conexión en Cuba. Funciona sin internet.">
+  <meta name="google" content="notranslate">
+  <meta name="theme-color" content="#EAF8FF">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Conex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="apple-touch-icon" href="icons/icono-180.png">
+  <link rel="icon" type="image/png" href="icons/icono-192.png">
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; height: 100%; background: #EAF8FF; }
+    #inicio { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center;
+      justify-content: center; gap: 18px; padding: 24px; text-align: center; background: #EAF8FF;
+      font: 700 17px/1.35 -apple-system, system-ui, Roboto, sans-serif; color: #0B2F4E; }
+    #inicio img { width: 104px; height: 104px; border-radius: 26px; }
+    #inicio p { margin: 0; max-width: 300px; }
+    #inicio progress { width: 220px; height: 10px; accent-color: #0277BD; }
+    #inicio button { border: 0; border-radius: 18px; padding: 14px 26px; font: inherit;
+      color: #fff; background: #0277BD; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <div id="inicio">
+    <img src="icons/icono-180.png" alt="">
+    <p id="texto" role="status">Abriendo Conex…</p>
+    <progress id="barra" max="1" value="0" hidden></progress>
+    <button id="otra" hidden>Reintentar</button>
+  </div>
+  <script src="arranque.js"></script>
+</body>
+</html>
