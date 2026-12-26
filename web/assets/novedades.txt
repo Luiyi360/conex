@@ -1,0 +1,6 @@
+• Mapa a pantalla completa: ábrelo entero con el botón de las esquinas.
+• Mapa más claro: mar azul, carreteras en amarillo y nombres de calles más grandes.
+• Antena de discos: la de muchos discos en una varilla, con medidas y pasos.
+• La luz: al buscar un circuito por su número, sale ese primero y los demás en orden.
+• La luz: si la empresa lleva horas sin nombrar tu circuito, ya no se cuentan horas sin luz. Se dice desde cuándo no hay noticias.
+• Novedades: al actualizar, un botón te enseña lo nuevo. También está en Ajustes.
